@@ -45,27 +45,10 @@ This application allows the users to Swap their items. When the user load our ap
 We broke the task down in to sections and assigned each person with a list of tasks to complete.
 
 * Mike Hui - GraphQL with Node js and express.js server, MongoDB and the Mongoose ODM for the database
-* Catherine Au - Homepage, Dashboard page, Swap Request Form, Add Product Form using React and React Semantic UI
-* Susan Miller - Login page with JWT Authentication, Online Messager, prepare seed data
-* Haider Ali   - Login page with JWT Authentication and sign up page using React and React Semantic UI
-
-
+* Susan Miller - Homepage, Dashboard page, Swap Request Form, Add Product Form using React and React Semantic UI
+  
 
 ## Links to Project:
 
 https://github.com/mikehui1124/Swap-Shop
 
-https://young-earth-93319.herokuapp.com/
-
-
-
-
-## Contact info
-
-https://github.com/mikehui1124
-
-https://github.com/marycatau
-
-https://github.com/smiller-2019
-
-https://github.com/haiderali1998
